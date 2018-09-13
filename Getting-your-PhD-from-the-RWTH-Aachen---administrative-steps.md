@@ -32,3 +32,5 @@ This is a day-workshop, quite interesting despite a not-so-attractive name
 
 # Publish 2 scientific articles as first author
 You should be the first author of two scientific research (be careful, reviews might not count as scientific papers)
+
+[Under building process]
