@@ -87,3 +87,4 @@ Check your RWTH email, they will tell you when&where you can take your "blue car
 
 ## CONGRATULATIONS! 
 **Now you can focus on your PhD!**
+Here are your next [steps](https://github.com/JLefortBesnard/Ph.D.Aachen-AdministrativeSteps-/wiki/Getting-your-PhD-from-the-RWTH-Aachen---administrative-steps-)
