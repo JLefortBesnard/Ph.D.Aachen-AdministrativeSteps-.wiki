@@ -1,7 +1,7 @@
 # Congratulations!
 
 You just got hired and that's great, a lot of fun is waiting for you!
-You need to pay attention to a few stuff in Germany. Thus here are the steps to get registered as a **citizen** (if you expect to live in Aachen), as a **student** (if you want to have the student status and get the *SemesterKarte* which allows you to take train, bus and metro for free in the whole NRW region) and as a **PhD worker** (in the RWTH Uniklinik). Finally, you'll find a list of each administrative **step to get your PhD**. Information about the PhD itself are written [there](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/) in English but I thought a subjective addition would be welcome.
+You need to pay attention to a few stuff in Germany. Thus here are the steps to get registered as a **citizen** (if you expect to live in Aachen), as a **student** (if you want to have the student status and get the *SemesterKarte* which allows you to take train, bus and metro for free in the whole NRW region) and as a **PhD worker** (in the RWTH Uniklinik). 
 
 You should first consider to be registered as a student and as a citizen (at the same time), and then as a PhD worker since you actually can't really do otherwise.
 
