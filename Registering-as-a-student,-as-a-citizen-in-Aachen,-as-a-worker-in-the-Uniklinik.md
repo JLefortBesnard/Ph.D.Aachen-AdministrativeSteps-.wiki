@@ -85,5 +85,5 @@ Check your RWTH email, they will tell you when&where you can take your "blue car
 * Go see Herr Qunaibi to create your email address from the Uniklinik (ask for his office at the information desk of the uniklinik)
 * Once you got it, go to the I.T. (only between 1pm and 2pm) department (ask at the information desk of the uniklinik) to activate your email address
 
-# CONGRATULATIONS! 
-*Now you can focus on your PhD!*
+## CONGRATULATIONS! 
+**Now you can focus on your PhD!**
