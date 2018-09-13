@@ -2,8 +2,33 @@
 
 You are registered as a citizen in Aachen, as a student in the RWTH Aachen university and as a worker in the Uniklinik ([steps to do so](https://github.com/JLefortBesnard/Ph.D.Aachen-AdministrativeSteps-/wiki/Registering-as-a-student,-as-a-citizen-in-Aachen,-as-a-worker-in-the-Uniklinik)). That's already a big step forward!
 
-Let's dig deeper into what things you need to pay attention to for getting your PhD.
+Let's dig deeper into what things you need to pay attention to for getting your PhD. Below, you'll find a list of each administrative **step to get your PhD**. Information about the PhD itself are written [there](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/) in English but I thought a subjective addition would be welcome.
 
+This was true in 2015-2018, make sure it is updated. Please update this document otherwise.
 
+## Submit the supervision agreement
+This has to be done **at least** one year before you submit your thesis!
+The document can be download from [there](http://www.medizin.rwth-aachen.de/go/id/qhcy/lidx/1)
 
+## Register to the center of doctoral study
 
+Send this original [document](http://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaaacutmc) to (valid in 2018): CDS@zhv.rwth-aachen.de
+
+## A certificate from the course "Introduction to Medical Terminology" 
+Only for Doctoral Candidates on the Dr. rer. medic. Track
+
+This class is in German but there is an English version, check with Susanne Wenzler (gte-med-sekr@ukaachen.de). More information [here](http://www.medizin.rwth-aachen.de/go/id/qhdc/lidx/1).
+
+There is only one or two English class per year, be careful! 
+
+To register, send her an email with whole Name and Surname, Date of birth, Place of birth (town and country), if existing Student number (Matrikelnummer), number of service card (UKA), and a copy of your "Betreuungsvereinbarung gem. § 5 Abs. 6 der Promotionsordnung der Medizinischen Fakultät der RWTH-Aachen".
+
+The exam can be quite tough, you might have to review the material for a few weeks to get ready.
+
+## A certificate from the course "Academic Misconduct and Good Academic Practice"
+Same here, it's in German ([info](http://www.medizin.rwth-aachen.de/go/id/qhda)) but there is an English version given by the center of doctoral studies.
+
+This is a day-workshop, quite interesting despite a not-so-attractive name
+
+# Publish 2 scientific articles as first author
+You should be the first author of two scientific research (be careful, reviews might not count as scientific papers)
