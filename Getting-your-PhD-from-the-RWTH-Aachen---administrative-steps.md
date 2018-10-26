@@ -1,5 +1,3 @@
-# Congratulations!
-
 You are registered as a citizen in Aachen, as a student in the RWTH Aachen university and as a worker in the Uniklinik ([steps to do so](https://github.com/JLefortBesnard/Ph.D.Aachen-AdministrativeSteps-/wiki/Registering-as-a-student,-as-a-citizen-in-Aachen,-as-a-worker-in-the-Uniklinik)). That's already a big step forward!
 
 Let's dig deeper into what things you need to pay attention to for getting your PhD (Dr. rer. medic., multiple publications as dissertation). Below, you'll find a list of each administrative **step to get your PhD**. Information about the PhD itself are written [there](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/) in English but I thought a subjective addition would be welcome.
@@ -37,6 +35,11 @@ You should be the first author of two scientific research (be careful, reviews m
 
 ## TO BE DONE ONCE YOU GOT TWO ARTICLES PUBLISHED
 
-The contact person in 2018 is Frau Schürkens
+The contact person in 2018 is Frau Schürkens. Give her the following documents:
+
+Your dissertation
+Signed template 1, 5, 6, 7 and 8
+A CD with 6 documents inside (Dissertation .doc and .pdf, German and English resume of your research .word and .pdf)
+  
 
 
