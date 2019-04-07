@@ -13,7 +13,12 @@ The document can be download [there](http://www.medizin.rwth-aachen.de/go/id/qhc
 ### Submit the application for the check of admission requirements for doctoral studies 
 Once you got the supervision agreement, submit the application for the check of admission requirements for doctoral studies (Antrag auf Prüfung der Zulassungsvoraussetzungen zur Promotion). You can download the document [there](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qicz/1-Voraussetzungen/lidx/1/).
 
-You need to attached these documents with the application form: A signed resume, a copy of your diploma + the originals, the official accredited translations for certificates/documents which are not in German, the supervision agreement, the assessment of foreign education documentation/certificates in accordance with the Central Office for Foreign Educational (Zentralstelle für ausländisches Bildungswesen) issued by the RWTH International Office
+You need to attached these documents with the application form: 
+* A signed resume
+* a copy of your diploma + the originals
+* the official accredited translations for certificates/documents which are not in German
+* the supervision agreement
+* the assessment of foreign education documentation/certificates in accordance with the Central Office for Foreign Educational (Zentralstelle für ausländisches Bildungswesen) issued by the RWTH International Office.
 
 
 ### Register to the center of doctoral study
