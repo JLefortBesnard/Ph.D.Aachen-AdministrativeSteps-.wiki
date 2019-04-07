@@ -22,7 +22,7 @@ You need to attached these documents with the application form:
 
 ### Test in theoretical medicine with your supervisor
 
-Your doctoral supervisor will then conduct a test in theoretical medicine with you.
+Your doctoral supervisor will then conduct a test in theoretical medicine with you. No worries about this test, they are only gonna ask you questions about your research itself. Since you are the expert, it's gonna be easy!
 
 ### Register to the center of doctoral study
 
