@@ -4,7 +4,7 @@ Let's dig deeper into what things you need to pay attention to for getting your 
 
 This was true in 2015-2018, make sure it is updated. Please update this document otherwise.
 
-## TO BE DONE AS SOON AS POSSIBLE
+## I. TO BE DONE AS SOON AS POSSIBLE
 
 ### Submit the supervision agreement
 This has to be done **at least** one year before you submit your thesis!
@@ -33,7 +33,7 @@ This is a day-workshop, quite interesting despite a not-so-attractive name
 ### Publish two scientific articles as first author
 You should be the first author of two scientific publications (be careful, reviews might not count as scientific papers). As written in the [info sheet](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/): "The independent drafting of the manuscript by the doctoral candidate is a prerequisite to submitting a publication as a dissertation". You should make sure that you wrote 100% of the first draft. Sometimes, during the submission process, the journal will ask what each author did in the specific article, make sure what you write is in accordance with what is required.
 
-## TO BE DONE ONCE YOU GOT TWO ARTICLES PUBLISHED
+## II. TO BE DONE ONCE YOU GOT TWO ARTICLES PUBLISHED
 
 The contact person in 2018 is Frau Schürkens (aschuerkens@ukaachen.de). Give her the following documents:
 
