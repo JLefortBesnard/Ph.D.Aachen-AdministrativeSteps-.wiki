@@ -30,7 +30,7 @@ Same here, it's in German ([info](http://www.medizin.rwth-aachen.de/go/id/qhda))
 
 This is a day-workshop, quite interesting despite a not-so-attractive name
 
-### Publish 2 scientific articles as first author
+### Publish two scientific articles as first author
 You should be the first author of two scientific publications (be careful, reviews might not count as scientific papers). As written in the [info sheet](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/): "The independent drafting of the manuscript by the doctoral candidate is a prerequisite to submitting a publication as a dissertation". You should make sure that you wrote 100% of the first draft. Sometimes, during the submission process, the journal will ask what each author did in the specific article, make sure what you write is in accordance with what is required.
 
 ## TO BE DONE ONCE YOU GOT TWO ARTICLES PUBLISHED
