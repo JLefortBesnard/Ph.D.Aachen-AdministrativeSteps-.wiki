@@ -87,4 +87,4 @@ Check your RWTH email, they will tell you when & where you can take your "blue c
 
 ## CONGRATULATIONS! 
 **Now you can focus on your PhD!**
-Here are your next [steps](https://github.com/JLefortBesnard/Ph.D.Aachen-AdministrativeSteps-/wiki/Getting-your-PhD-from-the-RWTH-Aachen---administrative-steps)
+Here are your next [steps](https://github.com/JLefortBesnard/Ph.D.Aachen-AdministrativeSteps-/wiki/Administrative-steps-to-get-your-PhD-for-the-RWTH-(Dr-rer-medic,-multiple-publications-as-dissertation))
