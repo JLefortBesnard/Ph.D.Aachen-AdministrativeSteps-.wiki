@@ -49,7 +49,7 @@ You should be the first author of two scientific publications (be careful, revie
 
 ## II. To be done as soon as you got 2 published articles (I suggest you even start once you submit your second article)
 
-The contact person in 2018 is Frau Schürkens (aschuerkens@ukaachen.de). Give her the documents asked in [info sheet](https://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/) (see the "downloads" tab at the bottom of the link) 
+The contact person in 2018 is Frau Schürkens (aschuerkens@ukaachen.de). Give her the documents asked in the [info sheet](https://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/) (see the "downloads" tab at the bottom of the link). In sum, the dissertation, the fully filled templates, a CD including dissertation + templates, a few other papers such as resume, police type O document, contract, etc...
 
 Be careful with every tiny little thing! A missing capital letter might make you have to reprint everything... Before printing 5 beautiful versions, I suggest you meet Mrs Schurkens with a PDF version of your complete dissertation to make sure everything is in here to avoid wasting paper and time
 
@@ -72,7 +72,7 @@ Tips for your presentation:
 I can send you mine if you need an example of a presentation, just send me an email (jlefortbesnard[at]tuta[dot]io)
 
 ## III. Get your diploma
-Once you defense done, you have to print 24 mandatory copies (with a specific format and an updated title page, more info [there](https://www.medizin.rwth-aachen.de/go/id/qeus/lidx/1/#aaaaaaaaaaaqhcs)). It costs around 250 euros (at least)
+Once your defense done, you have to print 24 mandatory copies (with a specific format and an updated title page, more info [there](https://www.medizin.rwth-aachen.de/go/id/qeus/lidx/1/#aaaaaaaaaaaqhcs)). It costs around 250 euros (at least)
 
 19 must be submitted to the University Library and 5 to the doctoral delegate
 
