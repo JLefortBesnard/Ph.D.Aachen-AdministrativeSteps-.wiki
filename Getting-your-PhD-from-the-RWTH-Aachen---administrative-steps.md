@@ -15,7 +15,7 @@ The document can be download [there](http://www.medizin.rwth-aachen.de/go/id/qhc
 Send this original [document](http://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaaacutmc) to (valid in 2018): CDS@zhv.rwth-aachen.de
 
 ### A certificate from the course "Introduction to Medical Terminology" 
-Only for doctoral candidates on the Dr. rer. medic. Track.
+Only for doctoral candidates on the Dr. rer. medic. track.
 
 This class is in German but there is an English version, check with Susanne Wenzler (gte-med-sekr@ukaachen.de). More information [here](http://www.medizin.rwth-aachen.de/go/id/qhdc/lidx/1).
 
