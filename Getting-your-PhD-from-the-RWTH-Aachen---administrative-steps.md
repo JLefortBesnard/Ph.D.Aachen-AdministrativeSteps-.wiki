@@ -20,6 +20,9 @@ You need to attached these documents with the application form:
 * the supervision agreement
 * the assessment of foreign education documentation/certificates in accordance with the Central Office for Foreign Educational (Zentralstelle für ausländisches Bildungswesen) issued by the RWTH International Office.
 
+### Test in theoretical medicine with your supervisor
+
+Your doctoral supervisor will then conduct a test in theoretical medicine with you.
 
 ### Register to the center of doctoral study
 
