@@ -49,11 +49,33 @@ You should be the first author of two scientific publications (be careful, revie
 
 ## II. TO BE DONE AS SOON AS YOU GOT TWO ARTICLES PUBLISHED
 
-The contact person in 2018 is Frau Schürkens (aschuerkens@ukaachen.de). Give her the following documents:
+The contact person in 2018 is Frau Schürkens (aschuerkens@ukaachen.de). Give her the documents asked in [info sheet](https://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qida/2-Antrag-auf-Zulassung/lidx/1/) (see the "downloads" tab at the bottom of the link). 
 
-. Your dissertation
-. Signed template 1, 5, 6, 7 and 8 from
-A CD with 6 documents inside (Dissertation .doc and .pdf, German and English resume of your research .word and .pdf)
-  
+Be careful with every tiny little thing! A missing capital letter might make you have to reprint everything... Before printing 5 beautiful versions, I suggest you meet Mrs Schurkens with a PDF version of your complete dissertation to make sure everything is in here to avoid wasting paper and time.
+
+You can borrow mine from the RWTH [library](http://index.ub.rwth-aachen.de/TouchPointClient_touchpoint/perma.do?q=0%3D%222660850%22+IN+%5B2%5D&v=sunrise&b=0&l=de) or download the PDF [here](/Dissertation_JLB_2019_OfficialVersion.pdf) to get an overview. Careful though, it's the final version thus not exactly what the first version should look like (the title page is different, the rest should be similar).
+
+Once you submitted everything to Mrs Schürkens, she will submit it to Doctoral Studies Commission. If everything is complete and correct, you will receive a written notification that the process has begun including names of both your reviewers and the chair. At the same time, your reviewers will receive a letter requesting a graded evaluation. They have two months to submit this.
+
+Once they submitted it, you must wait 2 to 4 weeks (more info [here](http://www.medizin.rwth-aachen.de/cms/Medizin/Die-Fakultaet/Karriere/Weiterbildungsangebote/Promotion-zum-Dr-rer-medic/~qidc/4-Auslage-vor-der-Fakultaet/lidx/1/)) until the coordinator receives a written notification that he/she can actually settle a defense date.
 
 
+## III. Defend you PhD thesis
+
+I suggest you reread your articles, each article of your bibliography, the main articles of your PhD reviewers and chair. Make a presentation that lasts around 10 minutes maximum (see with your supervisor for the time limit). Then, train again and again in front of different people, e.g., family, colleagues, friends, etc... and make them ask questions, whatever the questions, it is always useful.
+
+Tips for your presentation: 
+* Make it last for 2 minutes less than the time limit (if 10 minutes, make a presentation that lasts 8 minutes) because you will be stressed and most likely quicker than during the rehearsals.
+* Get supplementary slides to help you answering questions
+* Read a lot of presentation tips you can find online
+
+You can take a look at mine [here](/PhD_defense_LefortBesnard_.pdf)
+
+## III. Get your diploma
+Once you defense done, you have to print 24 mandatory copies (with a specific format and an updated title page, more info [there](https://www.medizin.rwth-aachen.de/go/id/qeus/lidx/1/#aaaaaaaaaaaqhcs)). It costs around 250 euros. 
+
+19 must be submitted to the University Library and 5 to the doctoral delegate.
+
+If the published copies submitted to the Dean's Office and University Library fulfill the the Faculty of Medicine's requirements, your diploma will be issued within 8 weeks (I got mine in about a month).
+
+CONGRATS!! You can now call yourself a doctor!
