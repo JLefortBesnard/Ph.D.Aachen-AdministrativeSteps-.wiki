@@ -53,7 +53,7 @@ The contact person in 2018 is Frau Schürkens (aschuerkens@ukaachen.de). Give he
 
 Be careful with every tiny little thing! A missing capital letter might make you have to reprint everything... Before printing 5 beautiful versions, I suggest you meet Mrs Schurkens with a PDF version of your complete dissertation to make sure everything is in here to avoid wasting paper and time
 
-You can borrow mine from the RWTH [library](http://index.ub.rwth-aachen.de/TouchPointClient_touchpoint/perma.do?q=0%3D%222660850%22+IN+%5B2%5D&v=sunrise&b=0&l=de) or download the PDF [here](https://github.com/JLefortBesnard/JLefortBesnard.github.io/blob/master/Dissertation_JLB_2019_OfficialVersion.pdf) to get an overview. Careful though, it's the final version thus not exactly what the first version should look like (the title page is different, the rest should be similar)
+You can borrow mine from the RWTH [library](http://index.ub.rwth-aachen.de/TouchPointClient_touchpoint/perma.do?q=0%3D%222660850%22+IN+%5B2%5D&v=sunrise&b=0&l=de) or ask me to send you the PDF (jlefortbesnard[at]tuta[dot]io) to get an overview. Careful though, it's the final version thus not exactly what the first version should look like (the title page is different, the rest should be similar)
 
 Once you submitted everything to Mrs Schürkens, she will submit it to Doctoral Studies Commission. If everything is complete and correct, you will receive a written notification that the process has begun including names of both your reviewers and the chair. At the same time, your reviewers will receive a letter requesting a graded evaluation. They have two months to submit this
 
@@ -69,7 +69,7 @@ Tips for your presentation:
 * get supplementary slides to help you answering questions
 * read a lot of presentation tips you can find online
 
-You can take a look at mine [here](https://github.com/JLefortBesnard/JLefortBesnard.github.io/blob/master/PhD_defense_LefortBesnard_.pdf)
+I can send you mine if you need an example of a presentation, just send me an email (jlefortbesnard[at]tuta[dot]io)
 
 ## III. Get your diploma
 Once you defense done, you have to print 24 mandatory copies (with a specific format and an updated title page, more info [there](https://www.medizin.rwth-aachen.de/go/id/qeus/lidx/1/#aaaaaaaaaaaqhcs)). It costs around 250 euros (at least)
