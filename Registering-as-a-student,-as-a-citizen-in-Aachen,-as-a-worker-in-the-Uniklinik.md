@@ -53,10 +53,10 @@ This office is at the 5th floor of the Super C, then right side/right side/door 
 When in front of the door, do it the german way: just knock and open the door (I did it the french way, knock and wait => that was quite long^^)
 
 Ask for these papers (to be filled):
-* The "to be filled" paper that proves that you are enrolled as a PhD student which is a proof that your supervisor is hiring you, she/he will have to sign it.
+* The "to be filled" paper (sorry, I don't remember the name) that proves that you are enrolled as a PhD student which is a proof that your supervisor is hiring you, she/he will have to sign it.
 * Give them your original university degree certificates, if not in english => translation necessary!
-* Ask for a paper that proves their originality (You will need it for your contract with the uniklinik) and ask them to send it to Mrs Rader ("register as a PhD worker")
-* They will give you the list of the needed documents (see the attached "needed document") & some administrative papers to fill (see below).
+* Ask for a paper that proves their originality (Zentralstelle für ausländisches Bildungswesen), you will need it for your contract with the uniklinik and ask them to send it to Mrs Rader ("register as a PhD worker")
+* They will give you the list of the needed documents & some administrative papers to fill (see below).
 
 Once your supervisor has signed the "to be filled" paper, bring back the paper and wait for an email with the included "Zulassungsbescheid" (Letter of acceptance) from the RWTH Aachen.
 
@@ -65,8 +65,8 @@ Once you got the "Zulassungsbescheid", go back there and bring the needed docume
 * Valid passport
 * Zulassungsbescheid (Letter of acceptance) from RWTH Aachen
 * Original university degree certificates. If you have received originals in English these originals must also be presented.
-* Officially recognised translations of the above certificates in German or English 
-* Written confirmation of a statutory German Health insurance => go to AOK here (Karlshof am Markt 52062 Aachen) and ask for a paper that proves that you already have an insurrance (you'll need it for your contrat) and tell them that you need a "sozialversicherungsausweis, ggf befreiungskarte und nachweis der mitgliedschaft zu einer berufstandischen versorgungseinrichtung (arzteversorgung)" (short way: kind of a social card number ^^ ) they know what to do, thus they will give you two papers=> the proof of "already insured" and the proof that you asked for the "social card number".
+* Officially recognised translations of the above certificates in German or English (I asked the international office of my previous university to translate them)
+* Written confirmation of a statutory German Health insurance => go to the AOK office there: Karlshof am Markt 52062 Aachen, and ask for a paper that proves that you already have an insurrance (you'll need it for your contrat) and tell them that you need a "sozialversicherungsausweis, ggf befreiungskarte und nachweis der mitgliedschaft zu einer berufstandischen versorgungseinrichtung (arzteversorgung)" (short way: kind of a social card number ^^ ). They know what to do, thus they will give you two papers=> the proof of "already insured" and the proof that you asked for the "social card number".
 * A valid address of residence in Germany (you do not need the proof of residence (anmeldebestatigung) so you can do it even if you still don't have a flat)
 
 They will give you the IBAN to pay the fees (around 250 euros per semester)
@@ -75,13 +75,13 @@ Once you paid it, you'll be able to create a student email address, check it oft
 
 You will receive your SemesterKarte (free transportation) a week after directly at your apartment address. Before getting it, you should consider to buy the "WocheTicket" (around 23 euros and bus&train for a week) which is the cheapest way to travel in Aachen.
 
-Check your RWTH email, they will tell you when&where you can take your "blue card" (student card) (a week after)
+Check your RWTH email, they will tell you when & where you can take your "blue card" (student card) (a week after)
 
 *Congratulation, your are officially a PhD student!*
 
 ## It's not over....
 * Now that your contract is signed, ask for your uniklinik card at the "magazin" of the uniklinik (ask at the information desk of the uniklinik)
-* Once you got your uniklinik card, ask Dr. Podoll to send a mail to the magazin to put an access to the doktorant room on your uniklinik card
+* Once you got your uniklinik card, ask Dr. Podoll to send a mail to the magazin to put an access to the doktorant room on your uniklinik card, or to get keys for the room your are sitting in.
 * Go see Herr Qunaibi to create your email address from the Uniklinik (ask for his office at the information desk of the uniklinik)
 * Once you got it, go to the I.T. (only between 1pm and 2pm) department (ask at the information desk of the uniklinik) to activate your email address
 
