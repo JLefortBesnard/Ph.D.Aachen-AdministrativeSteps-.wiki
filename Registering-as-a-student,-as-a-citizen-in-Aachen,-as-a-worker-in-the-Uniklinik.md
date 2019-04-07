@@ -46,7 +46,7 @@ She will give you a paper to be filled by Dr. Podoll (in the uniklinik, ask for 
 ## Registration as a student
 
 Go there: Dezernat für Internationale Hochschulbeziehungen – International Office
-Templergraben 57, 52062 Aachen/Germany (Phone: +49 241 80-90660, Fax: +49 241 80-92662, Office Hours: Mon,Tue,Thur,Fri: 9.30am-12.30pm) and Wed: 1pm-4pm.
+Templergraben 57, 52062 Aachen/Germany (Phone: +49 241 80-90660, Fax: +49 241 80-92662, Office Hours: Mon,Tue,Thur,Fri: 9.30am-12.30pm and Wed: 1pm-4pm).
 
 This office is at the 5th floor of the Super C, then right side/right side/door on your left ("international office" is written down)
 
